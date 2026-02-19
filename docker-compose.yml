@@ -1,14 +1,19 @@
 services:
   mc:
-    image: itzg/minecraft-server
+    image: itzg/minecraft-server:java17
     environment:
       EULA: "true"
+      CF_API_KEY: "${CF_API_KEY}"
+      MODPACK_PLATFORM: AUTO_CURSEFORGE
+      CF_PAGE_URL: https://www.curseforge.com/minecraft/modpacks/over-stars
+      OPS: "ShiningDespair"
+      ENABLE_WHITELIST: "TRUE"
+      ENFORCE_WHITELIST: "TRUE"
+      MEMORY: "8G"
     ports:
       - "25565:25565"
     volumes:
-      - data:/data
+      - ./data:/data
     stdin_open: true
     tty: true
     restart: unless-stopped
-volumes:
-  data: {}
