@@ -10,6 +10,8 @@ services:
       ENABLE_WHITELIST: "TRUE"
       ENFORCE_WHITELIST: "TRUE"
       MEMORY: "8G"
+      # RCON needed for backup coordination
+      RCON_PASSWORD: "minecraft"
     ports:
       - "25565:25565"
     volumes:
@@ -17,3 +19,28 @@ services:
     stdin_open: true
     tty: true
     restart: unless-stopped
+
+  backup:
+    image: itzg/mc-backup
+    restart: always
+    environment:
+      BACKUP_INTERVAL: "24h"
+      # Enable manual backup trigger by restarting this container
+      BACKUP_ON_STARTUP: "true"
+      RCON_HOST: "mc"
+      RCON_PASSWORD: "minecraft"
+      # Backup method: rclone (for Google Drive, etc.)
+      BACKUP_METHOD: "rclone"
+      # Configure these in .env or docker-compose.yml
+      RCLONE_REMOTE: "gdrive"
+      RCLONE_DEST_DIR: "minecraft-backups"
+      PRUNE_BACKUPS_DAYS: 7
+    volumes:
+      # Read-only access to server data
+      - ./data:/data:ro
+      # Mount rclone config directory
+      - ./rclone:/config/rclone
+      # Optional: ephemeral storage for creating archives before upload
+      # - ./temp-backups:/backups
+    depends_on:
+      - mc
