@@ -4,8 +4,7 @@ services:
     environment:
       EULA: "true"
       ALLOW_FLIGHT: "TRUE"
-      WORLD: "/worlds/bum.zip"
-      #  FORCE_WORLD_COPY: "TRUE"
+      FORCE_WORLD_COPY: "FALSE"
       CF_API_KEY: "${CF_API_KEY}"
       MODPACK_PLATFORM: AUTO_CURSEFORGE
       CF_PAGE_URL: https://www.curseforge.com/minecraft/modpacks/over-stars
@@ -17,7 +16,6 @@ services:
       - "25565:25565"
     volumes:
       - ./data:/data
-      - ./bum.zip:/worlds/bum.zip:ro
     stdin_open: true
     tty: true
     restart: unless-stopped
