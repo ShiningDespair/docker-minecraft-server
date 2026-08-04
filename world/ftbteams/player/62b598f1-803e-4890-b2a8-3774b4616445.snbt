@@ -1,0 +1,15 @@
+{
+	id: "62b598f1-803e-4890-b2a8-3774b4616445"
+	type: "player"
+	player_name: "kingwarior"
+	ranks: { }
+	properties: {
+		"ftbteams:display_name": "kingwarior"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FFBE59"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}

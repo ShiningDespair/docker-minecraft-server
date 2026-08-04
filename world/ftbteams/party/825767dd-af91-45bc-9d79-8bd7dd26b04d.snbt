@@ -1,0 +1,22 @@
+{
+	id: "825767dd-af91-45bc-9d79-8bd7dd26b04d"
+	type: "party"
+	owner: "62b598f1-803e-4890-b2a8-3774b4616445"
+	ranks: {
+		62b598f1-803e-4890-b2a8-3774b4616445: "owner"
+		84ff7591-67b1-419a-8679-effffadaec6d: "member"
+	}
+	properties: {
+		"ftbteams:display_name": "kingwarior's Party"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FFBE59"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [
+		{ from: "00000000-0000-0000-0000-000000000000", date: 1771024648675L, text: "{\"color\":\"yellow\",\"translate\":\"ftbteams.message.joined\",\"with\":[{\"text\":\"kingwarior\"}]}" }
+		{ from: "62b598f1-803e-4890-b2a8-3774b4616445", date: 1771024648679L, text: "{\"color\":\"green\",\"translate\":\"ftbteams.message.invited\",\"with\":[{\"color\":\"yellow\",\"text\":\"ShiningDespair\"}]}" }
+		{ from: "00000000-0000-0000-0000-000000000000", date: 1771024652508L, text: "{\"color\":\"green\",\"translate\":\"ftbteams.message.joined\",\"with\":[{\"text\":\"ShiningDespair\"}]}" }
+	]
+	extra: { }
+}

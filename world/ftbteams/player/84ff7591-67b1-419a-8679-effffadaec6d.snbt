@@ -1,0 +1,15 @@
+{
+	id: "84ff7591-67b1-419a-8679-effffadaec6d"
+	type: "player"
+	player_name: "ShiningDespair"
+	ranks: { }
+	properties: {
+		"ftbteams:display_name": "ShiningDespair"
+		"ftbteams:description": ""
+		"ftbteams:color": "#D3FF59"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
